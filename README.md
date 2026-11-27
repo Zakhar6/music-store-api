@@ -175,3 +175,21 @@ SQL-скрипт database/migration.sql забезпечує:
 - Захист від неавтентифікованих запитів.
 - Валідацію вхідних даних.
 - Коректне повернення HTTP-кодів стану.
+
+## Діаграми системи
+
+### ER-діаграма бази даних (ER Diagram)
+
+![ER Diagram](music_store_erd.png)
+
+### UML-діаграма класів (Class Diagram)
+
+![UML Class Diagram](music_store_class_diagram.png)
+
+### UML-діаграма послідовності (Sequence Diagram)
+
+![UML Sequence Diagram](music_store_sequence_diagram.png)
+
+### UML-діаграма варіантів використання (Use Case Diagram)
+
+![UML Use Case Diagram](music_store_use_case_diagram.png)
