@@ -1,6 +1,6 @@
 package com.musicstore.api.controller;
 
-import com.musicstore.api.model.Product;
+import com.musicstore.api.dto.ProductDTO;
 import com.musicstore.api.service.ProductService;
 import jakarta.validation.Valid;
 import org.springframework.http.HttpStatus;
@@ -18,24 +18,24 @@ public class ProductController {
     }
 
     @GetMapping
-    public List<Product> getAllProducts() {
+    public List<ProductDTO> getAllProducts() {
         return productService.getAllProducts();
     }
 
     @GetMapping("/{id}")
-    public Product getProductById(@PathVariable Long id) {
+    public ProductDTO getProductById(@PathVariable Long id) {
         return productService.getProductById(id);
     }
 
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
-    public Product createProduct(@Valid @RequestBody Product product) {
+    public ProductDTO createProduct(@Valid @RequestBody ProductDTO product) {
         return productService.createProduct(product);
     }
 
     @PutMapping("/{id}")
-    public Product updateProduct(@PathVariable Long id,
-                                 @Valid @RequestBody Product product) {
+    public ProductDTO updateProduct(@PathVariable Long id,
+                                    @Valid @RequestBody ProductDTO product) {
         return productService.updateProduct(id, product);
     }
 
