@@ -33,6 +33,5 @@ build/
 .vscode/
 
 ### Sensitive configuration ###
-src/main/resources/application.properties
 .env
 *.log
