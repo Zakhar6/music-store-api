@@ -1,87 +1,191 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Сторінка-1" id="5jEXUNGcjH43PMAF534D">
-    <mxGraphModel dx="745" dy="388" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1930" dy="814" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="lYogxMw6PSBagyMiiST1-7" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-2" value="GET /api/products">
-          <mxGeometry relative="1" x="0.0083" y="10" as="geometry">
-            <mxPoint x="1" as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-19" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-2" value="GET /api/products">
+          <mxGeometry relative="1" x="0.0733" y="10" as="geometry">
+            <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="219.50000000000023" y="150" />
+              <mxPoint x="170" y="170" />
             </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-37" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-1" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="619.9999999999999" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-38" connectable="0" parent="lYogxMw6PSBagyMiiST1-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GET /api/products" vertex="1">
+          <mxGeometry relative="1" x="0.4275" as="geometry">
+            <mxPoint x="-31" y="-10" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="lYogxMw6PSBagyMiiST1-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Client" vertex="1">
-          <mxGeometry height="300" width="100" x="110" y="60" as="geometry" />
+          <mxGeometry height="750" width="100" x="-30" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-8" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-3" value="getAllProducts()">
-          <mxGeometry relative="1" x="0.0081" y="10" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-20" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-16" value="getAllProducts()">
+          <mxGeometry relative="1" x="0.0083" y="10" as="geometry">
+            <mxPoint x="1" as="offset" />
             <Array as="points">
-              <mxPoint x="341.5000000000002" y="170" />
+              <mxPoint x="300" y="200" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-15" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-1" value="200 OK (JSON)">
-          <mxGeometry relative="1" x="-0.0083" y="-10" as="geometry">
-            <mxPoint x="1" as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-33" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-1">
+          <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="219.50000000000023" y="320" />
+              <mxPoint x="20" y="550" />
             </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-34" connectable="0" parent="lYogxMw6PSBagyMiiST1-33" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="200 OK (JSON)" vertex="1">
+          <mxGeometry relative="1" x="0.2907" y="-5" as="geometry">
+            <mxPoint x="23" y="-5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-39" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-16">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-40" connectable="0" parent="lYogxMw6PSBagyMiiST1-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="getAllProducts()" vertex="1">
+          <mxGeometry relative="1" x="0.4338" y="1" as="geometry">
+            <mxPoint x="-25" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-43" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-2" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="770" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-44" connectable="0" parent="lYogxMw6PSBagyMiiST1-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="200 OK (JSON)" vertex="1">
+          <mxGeometry relative="1" x="-0.4317" y="2" as="geometry">
+            <mxPoint x="-26" y="-12" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="lYogxMw6PSBagyMiiST1-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ProductController" vertex="1">
-          <mxGeometry height="300" width="100" x="230" y="60" as="geometry" />
+          <mxGeometry height="750" width="100" x="120" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-9" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-4" value="findAll()">
-          <mxGeometry relative="1" x="0.0083" y="10" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-22" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-4">
+          <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="463.5" y="190" />
+              <mxPoint x="570" y="290.0000000000001" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-14" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-2" value="Product list">
-          <mxGeometry relative="1" x="0.0242" y="-10" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-23" connectable="0" parent="lYogxMw6PSBagyMiiST1-22" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="findAll()" vertex="1">
+          <mxGeometry relative="1" x="0.1738" y="-1" as="geometry">
+            <mxPoint x="-10" y="-11" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-30" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-3" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-16">
+          <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="341.5000000000002" y="290" />
+              <mxPoint x="280.0000000000002" y="460" />
             </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-31" connectable="0" parent="lYogxMw6PSBagyMiiST1-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="List&amp;lt;ProductDTO&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2401" y="-2" as="geometry">
+            <mxPoint x="16" y="-8" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="lYogxMw6PSBagyMiiST1-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ProductService" vertex="1">
-          <mxGeometry height="300" width="100" x="354" y="60" as="geometry" />
+          <mxGeometry height="750" width="100" x="357" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-10" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-4" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-5" value="SELECT">
-          <mxGeometry relative="1" x="0.0083" y="10" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-24" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-4" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-5">
+          <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="583.5" y="210" />
+              <mxPoint x="680" y="320" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-13" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-4" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-3" value="List&amp;lt;Product&amp;gt;">
-          <mxGeometry relative="1" x="-0.0083" y="-10" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-25" connectable="0" parent="lYogxMw6PSBagyMiiST1-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="SELECT" vertex="1">
+          <mxGeometry relative="1" x="0.4361" as="geometry">
+            <mxPoint x="-27" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-28" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-4" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-3">
+          <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="463.5" y="270" />
+              <mxPoint x="440" y="420" />
             </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-29" connectable="0" parent="lYogxMw6PSBagyMiiST1-28" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="List&amp;lt;Product&amp;gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.355" y="-2" as="geometry">
+            <mxPoint x="-22" y="-8" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="lYogxMw6PSBagyMiiST1-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ProductRepository" vertex="1">
-          <mxGeometry height="300" width="100" x="474" y="60" as="geometry" />
+          <mxGeometry height="750" width="100" x="490" y="50" as="geometry" />
         </mxCell>
-        <mxCell id="lYogxMw6PSBagyMiiST1-12" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-5" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-4" value="Result set">
-          <mxGeometry relative="1" x="-0.0083" y="-10" as="geometry">
-            <mxPoint as="offset" />
+        <mxCell id="lYogxMw6PSBagyMiiST1-26" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-5" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-4">
+          <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="583.5" y="250" />
+              <mxPoint x="614.5" y="380" />
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-27" connectable="0" parent="lYogxMw6PSBagyMiiST1-26" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Result set&amp;nbsp;" vertex="1">
+          <mxGeometry relative="1" x="-0.4522" y="-1" as="geometry">
+            <mxPoint x="-28" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
         <mxCell id="lYogxMw6PSBagyMiiST1-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="PostgreSQL" vertex="1">
-          <mxGeometry height="300" width="100" x="594" y="60" as="geometry" />
+          <mxGeometry height="750" width="100" x="640" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-21" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-16" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="lYogxMw6PSBagyMiiST1-3" value="getAllProducts()">
+          <mxGeometry relative="1" x="0.0342" y="10" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="340" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-35" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-16" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="190" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-36" connectable="0" parent="lYogxMw6PSBagyMiiST1-35" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Product list" vertex="1">
+          <mxGeometry relative="1" x="0.4989" as="geometry">
+            <mxPoint x="31" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-41" edge="1" parent="1" source="lYogxMw6PSBagyMiiST1-16" style="edgeStyle=sequenceEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=0;curved=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="lYogxMw6PSBagyMiiST1-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="229.50000000000023" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-42" connectable="0" parent="lYogxMw6PSBagyMiiST1-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Cached product list&amp;nbsp;" vertex="1">
+          <mxGeometry relative="1" x="-0.3127" as="geometry">
+            <mxPoint x="-18" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-16" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;sequenceEdgeStyle&quot;,&quot;libavoidRouting&quot;:0,&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Spring Cache (Proxy)" vertex="1">
+          <mxGeometry height="750" width="100" x="240" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-45" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" value="1. Cache Miss" vertex="1">
+          <mxGeometry height="450" width="770" x="-30" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-49" parent="lYogxMw6PSBagyMiiST1-45" style="text;html=1;whiteSpace=wrap;strokeColor=#82b366;fillColor=#d5e8d4;align=center;verticalAlign=middle;rounded=0;" value="Store in cache" vertex="1">
+          <mxGeometry height="10" width="80" x="280" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="lYogxMw6PSBagyMiiST1-46" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" value="2. Cache Hit" vertex="1">
+          <mxGeometry height="230" width="770" x="-30" y="570" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

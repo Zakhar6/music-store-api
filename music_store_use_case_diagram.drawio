@@ -1,20 +1,32 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Сторінка-1" id="R6OpSmnlnKtFD0agiRs3">
-    <mxGraphModel dx="508" dy="388" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="943" dy="562" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="LEQDECJ_vGoKHmWg-loM-15" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="LEQDECJ_vGoKHmWg-loM-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Client" vertex="1">
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-32" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-27">
+          <mxGeometry relative="1" x="-0.0003" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="190" />
+              <mxPoint x="310" y="320" />
+              <mxPoint x="542.3" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Guest" vertex="1">
           <mxGeometry height="60" width="30" x="260" y="170" as="geometry" />
         </mxCell>
         <mxCell id="LEQDECJ_vGoKHmWg-loM-16" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-3">
           <mxGeometry relative="1" x="-0.0029" as="geometry" />
         </mxCell>
-        <mxCell id="LEQDECJ_vGoKHmWg-loM-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Administrator" vertex="1">
-          <mxGeometry height="60" width="30" x="560" y="170" as="geometry" />
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-36" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-2" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Administrator&lt;div&gt;(ADMIN)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="30" x="740" y="170" as="geometry" />
         </mxCell>
         <mxCell id="LEQDECJ_vGoKHmWg-loM-3" parent="1" style="ellipse;html=1;whiteSpace=wrap;" value="View all products" vertex="1">
           <mxGeometry height="40" width="151" x="338.5" y="70" as="geometry" />
@@ -47,7 +59,73 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="LEQDECJ_vGoKHmWg-loM-24" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=160;" value="MusicStoreAPI" vertex="1">
-          <mxGeometry height="300" width="190" x="320" y="30" as="geometry" />
+          <mxGeometry height="500" width="370" x="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-27" parent="LEQDECJ_vGoKHmWg-loM-24" style="ellipse;html=1;whiteSpace=wrap;" value="Search products" vertex="1">
+          <mxGeometry height="40" width="151" x="200" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-37" edge="1" parent="LEQDECJ_vGoKHmWg-loM-24" source="LEQDECJ_vGoKHmWg-loM-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="LEQDECJ_vGoKHmWg-loM-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-40" connectable="0" parent="LEQDECJ_vGoKHmWg-loM-37" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="«extend»" vertex="1">
+          <mxGeometry relative="1" x="-0.4417" as="geometry">
+            <mxPoint y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-31" parent="LEQDECJ_vGoKHmWg-loM-24" style="ellipse;html=1;whiteSpace=wrap;" value="Filter products" vertex="1">
+          <mxGeometry height="40" width="151" x="100" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-39" edge="1" parent="LEQDECJ_vGoKHmWg-loM-24" source="LEQDECJ_vGoKHmWg-loM-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="LEQDECJ_vGoKHmWg-loM-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-42" connectable="0" parent="LEQDECJ_vGoKHmWg-loM-39" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="«extend»" vertex="1">
+          <mxGeometry relative="1" x="-0.6474" as="geometry">
+            <mxPoint x="-2" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-29" parent="LEQDECJ_vGoKHmWg-loM-24" style="ellipse;html=1;whiteSpace=wrap;" value="Paginate products" vertex="1">
+          <mxGeometry height="40" width="151" x="100" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-38" edge="1" parent="LEQDECJ_vGoKHmWg-loM-24" source="LEQDECJ_vGoKHmWg-loM-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=1;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;dashPattern=8 8;" target="LEQDECJ_vGoKHmWg-loM-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-41" connectable="0" parent="LEQDECJ_vGoKHmWg-loM-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="«extend»" vertex="1">
+          <mxGeometry relative="1" x="-0.5453" as="geometry">
+            <mxPoint x="-3" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-30" parent="LEQDECJ_vGoKHmWg-loM-24" style="ellipse;html=1;whiteSpace=wrap;" value="Sort products" vertex="1">
+          <mxGeometry height="40" width="151" x="100" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-33" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-3">
+          <mxGeometry relative="1" x="0.0198" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="300" />
+              <mxPoint x="220" y="300" />
+              <mxPoint x="220" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-34" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-4">
+          <mxGeometry relative="1" x="0.0046" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="300" />
+              <mxPoint x="330" y="300" />
+              <mxPoint x="330" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-35" edge="1" parent="1" source="LEQDECJ_vGoKHmWg-loM-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;endArrow=none;endFill=0;" target="LEQDECJ_vGoKHmWg-loM-27">
+          <mxGeometry relative="1" x="-0.0004" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="330" />
+              <mxPoint x="470" y="330" />
+              <mxPoint x="470" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LEQDECJ_vGoKHmWg-loM-26" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="User (USER)" vertex="1">
+          <mxGeometry height="60" width="30" x="260" y="290" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
